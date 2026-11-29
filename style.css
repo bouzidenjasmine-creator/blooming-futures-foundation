@@ -1,0 +1,56 @@
+
+/* The Blooming Futures Foundation Stylesheet */
+
+body {
+    background-color: #f5f2e9;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #829681;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+main {
+    background-color: #ffffff;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 900px;
+}
+
+h2 {
+    color: #627b63;
+}
+
+h3 {
+    color: #a8894d;
+}
+
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
