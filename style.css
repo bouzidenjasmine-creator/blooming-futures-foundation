@@ -6,6 +6,7 @@ body {
     color: #333333;
     font-family: Arial, sans-serif;
     margin: 0;
+    line-height: 1.6;
 }
 
 header {
@@ -33,11 +34,16 @@ nav a {
     font-weight: bold;
 }
 
+nav a:hover {
+    color: #d8c69a;
+}
+
 main {
     background-color: #ffffff;
     margin: 20px auto;
     padding: 25px;
     max-width: 900px;
+    box-sizing: border-box;
 }
 
 h2 {
@@ -48,9 +54,99 @@ h3 {
     color: #a8894d;
 }
 
+/* Homepage image */
+
+#welcome img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Images on About Us and Programs pages */
+
+.page-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+a {
+    color: #627b63;
+}
+
+/* Programs page table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #d5d5d5;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #829681;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f2e9;
+}
+
 footer {
     background-color: #333333;
     color: #ffffff;
     text-align: center;
     padding: 15px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        margin: 10px;
+        padding: 18px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
 }
